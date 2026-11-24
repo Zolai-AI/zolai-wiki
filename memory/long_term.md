@@ -18,7 +18,7 @@
 ### Key Lessons Learned
 - Kaggle API CANNOT make public datasets private (web UI only)
 - Tedim Chin ISO 639-3 code is `ctd` (not 'zolai')
-- HuggingFace upload: use `huggingface_hub.HfApi().upload_file()` with PYTHONPATH=/home/peter/.local/lib/python3.12/site-packages
+- HuggingFace upload: use `huggingface_hub.HfApi().upload_file()` with PYTHONPATH=$HOME/.local/lib/python3.12/site-packages
 - git filter-repo removes remote — must re-add with `git remote add origin URL`
 - systemd service files: use `%i` specifier instead of hardcoded username
 - parents[] depth: scripts/foo.py=parents[1], scripts/sub/foo.py=parents[2]

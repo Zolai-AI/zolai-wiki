@@ -245,13 +245,13 @@ python scripts/expand_dictionary_v3.py
 python scripts/continuous_improvement_v3.py
 
 # Query database
-sqlite3 /home/peter/Documents/Projects/zolai/data/processed/rebuild_v3/dictionary_v3.db
+sqlite3 $ZOLAI_PROJECTS/zolai/data/processed/rebuild_v3/dictionary_v3.db
 
 # Export to JSONL
 python -c "import sqlite3; conn = sqlite3.connect('dictionary_v3.db'); ..."
 
 # Check audit results
-cat /home/peter/Documents/Projects/zolai/data/processed/rebuild_v3/audit_v3.json | python -m json.tool
+cat $ZOLAI_PROJECTS/zolai/data/processed/rebuild_v3/audit_v3.json | python -m json.tool
 ```
 
 ---
