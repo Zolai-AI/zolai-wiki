@@ -7,7 +7,7 @@ system (core / web / tauri / datasets / training / wiki). Read the six-file
 `context/` set at session start — it is the ground truth for **this repo only**.
 
 ## Shared Data
-- Corpora, datasets, and bulk artifacts live in the container shared folder at `../data` (relative to this repo). This is **not** committed to this repo — it is a shared, gitignored directory (6.3G) across all six repos. The wiki content itself is stored in this repo.
+- Corpora, datasets, and bulk artifacts live in the container shared folder at `../data` (relative to this repo). This is **not** committed to this repo — it is a shared, gitignored directory across the Zolai-AI org repos. The wiki content itself is stored in this repo.
 - See `../data/README.md` and `../data/DATA_INDEX.md` for data inventory.
 
 ## Scoping
@@ -57,3 +57,15 @@ manifest version, RAG feed). See `README.md` > Connect.
 
 - Wiki markdown is published content: API examples and snippets use placeholders (`${VAR}`) only, never values.
 - Canonical rules: workspace-root `AGENTS.md` § Secret Hygiene. Full procedure: `../context/code-standards.md` § Secret Hygiene — Prevention. Staged-change scan gate: `secret-scan` subagent; checklist: `secret-hygiene` skill. Do not duplicate that block here.
+
+## Workspace alignment (2026-11-24)
+
+`zolai-wiki` is the knowledge ground truth feeding `zolai-core`; published markdown
+stays ZVS-2018 aligned. This repo follows the workspace-canonical 7-stage SDLC and
+document map.
+
+### ALIGNMENT RECORD — zolai-wiki
+
+- Canonical SDLC: [`../docs/SDLC.md`](../docs/SDLC.md)
+- Canonical source-of-truth: [`../docs/governance/source-of-truth.md`](../docs/governance/source-of-truth.md)
+- Status: aligned 2026-11-24; `docs/ROADMAP.md` (workspace root) is canonical, the local SMART-goals roadmap is deprecated.
