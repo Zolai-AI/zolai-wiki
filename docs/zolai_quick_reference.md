@@ -90,8 +90,8 @@ Bang hang pai na hiam?  "Why do you go?" (content)
 | 60 | `Tua hi ahih.` | That is. |
 | 61 | `Tua pen...` | That is... |
 | 62 | `Ahih manin...` | Because... |
-| 63 | `Ahih zongin...` | Therefore... |
-| 64 | `Tua banah...` | Therefore... |
+| 63 | `Ahih zongin...` | However / but... |
+| 64 | `Tua banah...` | Furthermore / in addition... |
 | 65 | `Tua manin...` | Because of that... |
 | 66 | `Tua ziakin...` | That's why... |
 | 67 | `Tua ahih...` | That is... |

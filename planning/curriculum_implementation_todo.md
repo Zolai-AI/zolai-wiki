@@ -1,5 +1,6 @@
 # Curriculum Implementation Tasks & Todo List
 
+**Last reviewed:** 2026-11-25 (workspace plan refresh; verify statuses against current repo evidence before execution)
 This plan outlines the steps required to integrate the A1-B2 proficiency levels into the Zolai AI tutoring system and dataset pipeline.
 
 ---

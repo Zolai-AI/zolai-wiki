@@ -46,7 +46,7 @@ Zolai (also known as Tedim Chin or Zopau) is a Tibeto-Burman language (specifica
 Orthography and grammar standardization for Zolai are strictly guided by the **Zokam Standard Version (ZVS v9)**. This project adopts ZVS v9 as the normative mandate.
 
 **MANDATORY: Strict Tedim Zolai**
-This project is exclusively for the **Tedim** language. All non-Tedim (Hakha, Falam, Mizo, etc.) vocabulary, grammar, and orthography are **STRICTLY FORBIDDEN** in generation. 
+This project is exclusively for the **Tedim** language. All non-Tedim (Hakha, Falam, Mizo, etc.) vocabulary, grammar, and orthography are **STRICTLY FORBIDDEN** in generation.
 
 ---
 
@@ -85,10 +85,10 @@ SOV (Subject-Object-Verb) — Correct ONLY with explicit agent marker "in":
   Ka pa in laibu sim hi.
   (My father book read am.)
   = My father reads a book.
-  
+
   Kei in laibu ka sim hi.
   = I read a book.
-  
+
   Ken laibu ka sim hi.
   = I read a book. (Ken = Kei in)
 
@@ -720,7 +720,7 @@ Extracted from official educational materials (Zolai Simbu Tan Lang to Tan Li):
 
 ### 6.1 Verb Stem Alternation (Stem I and Stem II)
 
-A unique and critical feature of Zolai (and Kuki-Chin languages) is **Verb Stem Alternation**. Most verbs have two forms, depending on the grammatical context. 
+A unique and critical feature of Zolai (and Kuki-Chin languages) is **Verb Stem Alternation**. Most verbs have two forms, depending on the grammatical context.
 
 - **Stem I (Form I)** is primarily used in main, independent, affirmative, indicative clauses.
 - **Stem II (Form II)** is used in dependent clauses, negative clauses, interrogatives, nominalized forms (verbs turning into nouns), and sometimes to topicalize objects.
@@ -1462,7 +1462,7 @@ Lai (noun)
 ## 1. Basic Sentence Structure
 
 ### Ergativity (The 'in' Marker)
-Zolai uses an ergative-absolutive alignment. 
+Zolai uses an ergative-absolutive alignment.
 - The subject of a **transitive verb** (an action with an object) requires the agentive marker `in`.
 - `Kei` (I) + `in` = `Ken` (I did it)
 - `Amah` (He/She) + `in` = `Aman` (He/She did it)
@@ -3938,9 +3938,9 @@ When the relative clause is more descriptive, the verb often stays in its primar
     - *Example:* `Pai lehang...` (If we go...)
 
 ### The "Unless" Clause (Ahihleh / Ahihkei leh)
-"Unless" is handled by "If not" using specific negation markers based on the subject. 
+"Unless" is handled by "If not" using specific negation markers based on the subject.
 
-**CRITICAL RULE:** For 2nd person subjects (`Nong`), use `kei` instead of `lo`. 
+**CRITICAL RULE:** For 2nd person subjects (`Nong`), use `kei` instead of `lo`.
 - **Correct (2nd Person):** `Nong pai kei a leh...` or `Nong pai kei leh...` (If you don't come / Unless you come).
 - **Wrong:** `Nong pai kei a leh...`
 
@@ -5376,7 +5376,7 @@ Koici thuakkha ding = what to do about it
 ### `cih` as nominalizer/quotative
 ```
 "lungnopna" cih kammal = the word "lungnopna"
-kimawl pen laisinna vai-maban sunga kihelpih a mungpi khat bangin a masak cih = 
+kimawl pen laisinna vai-maban sunga kihelpih a mungpi khat bangin a masak cih =
   that play is considered one of the most important elements within the learning process
 ```
 
@@ -5436,7 +5436,7 @@ While descriptive nouns preserve the linguistic integrity and logic of Zolai, fo
 When translating or tutoring tech terms, the AI should use the loanword first, and use the descriptive Zolai compound only if explaining the concept:
 ```zolai
 Tuni in AI thu i kikum ding hi. (Today we will discuss AI.)
-AI i cih in a kibawltawm pilna (Artificial Wisdom) cihna ahi hi. 
+AI i cih in a kibawltawm pilna (Artificial Wisdom) cihna ahi hi.
 (What we call AI means artificial wisdom.)
 
 Water pump i cih in tui hup set cihna ahi hi.
@@ -5466,7 +5466,7 @@ Zolai vocabulary for health and medicine combines traditional terms for wellness
 - **Sianthona:** Hygiene / Cleanliness.
 
 ## Decision / Application
-The AI Tutor should use these terms when creating situational dialogues about visiting the doctor, explaining symptoms, or discussing public health. 
+The AI Tutor should use these terms when creating situational dialogues about visiting the doctor, explaining symptoms, or discussing public health.
 
 ## Reason
 Providing users with accurate healthcare vocabulary is critical for practical communication. Understanding that "pain" in Zolai is often expressed by appending `na` to the specific body part (e.g., `Lu` [Head] + `na` [pain]) helps learners logically construct their own symptoms.
@@ -6320,9 +6320,9 @@ One of the most defining moments for Zomi global awareness was the **Labor Corps
 Avoid these common mistakes when generating Zolai Tedim.
 
 ## 1. Mixing Dialects
-- **Mistake:** Using "pasian" (Hakha) for God.
+- **Mistake:** Using "pathian" (Hakha/Falam) for God.
 - **Correct:** Always use "Pasian".
-- **Also avoid:** `gam` (use `gam`), `tapa` (use `tapa`), `topa` (use `topa`), `???` (use `kumpipa`), `tua`/`tuan` (use `tua`), `nunnak` (use `nuntakna`), `zalenna` (use `suahtakna`)
+- **Also avoid:** `ram` (use `gam`), `fapa` (use `tapa`), `bawipa` (use `Topa`), `siangpahrang` (use `kumpipa`), `cu`/`cun` (use `tua`), `nunnak` (use `nuntakna`), `suah` (use `suahtakna`)
 
 ## 2. Incorrect Greeting Responses
 - **Mistake:** Replying "Man ei" when asked "Na dam na?" (How are you?).

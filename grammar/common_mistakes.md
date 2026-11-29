@@ -4,9 +4,9 @@
 Avoid these common mistakes when generating Zolai Tedim.
 
 ## 1. Mixing Dialects
-- **Mistake:** Using "pasian" (Hakha) for God.
+- **Mistake:** Using "pathian" (Hakha/Falam) for God.
 - **Correct:** Always use "Pasian".
-- **Also avoid:** `gam` (use `gam`), `tapa` (use `tapa`), `topa` (use `topa`), `???` (use `kumpipa`), `tua`/`tuan` (use `tua`), `nunnak` (use `nuntakna`), `zalenna` (use `suahtakna`)
+- **Also avoid:** `ram` (use `gam`), `fapa` (use `tapa`), `bawipa` (use `Topa`), `siangpahrang` (use `kumpipa`), `cu`/`cun` (use `tua`), `nunnak` (use `nuntakna`), `suah` (use `suahtakna`)
 
 ## 2. Incorrect Greeting Responses
 - **Mistake:** Replying "Man ei" when asked "Na dam na?" (How are you?).

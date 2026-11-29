@@ -1,70 +1,40 @@
-# Zolai Tone System (4 Tones like Chinese)
+# Zolai Tone System
+
+> **Canonical reference**: [linguistics/phonetics_ipa.md](../linguistics/phonetics_ipa.md)
+> This file is a short summary. For IPA tone letters, Chao numbers, grapheme mappings, and implementation rules, use the canonical reference.
 
 ## Overview
-Zolai is a tonal language with 4 tones, similar to Chinese. The same spelling can have different meanings depending on tone.
 
-**Source**: `data/reference/grammar/lesson_02_Tone_Sandhi_Tedim_Zomi_Toponyms.md` by Taang Zomi
+Zolai (Tedim) is a tonal language. Tone distinguishes meaning even when spelling is identical.
 
-## The 4 Tones
+## Practical 4-Tone Model
 
-| Tone | Name | Pitch | Description |
-|------|------|-------|-------------|
-| T1 | High | High level | High pitch |
-| T2 | High Falling | Falls from high | Only appears via tone sandhi |
-| T3 | Low | Low level | Low pitch |
-| T4 | Creaky | Glottalized | Glottalized/creaky voice |
+| Tone | Label | IPA (approx.) | Chao | Description | Example (analysis) |
+|---|---|---|---|---|---|
+| T1 | High | ˥ | 55 | High level | `ká` |
+| T2 | Mid | ˧ | 33 | Mid level | `kā` |
+| T3 | Low | ˩ | 11 | Low level | `kà` |
+| T4 | Falling | ˥˩ | 51 | High falling | `kâ` |
 
-## Tone Sandhi Rules (19 Rules)
+> IPA/Chao marks are analysis notation; ordinary Zolai text usually leaves tone unmarked.
 
-When tones combine in compounds, they change according to 19 rules:
+## ZVS Extended Analysis
 
-### Unchanged Combinations (Section 1)
-- T1 + T1 = T1.T1
-- T1 + T3 = T1.T3
-- T1 + T4 = T1.T4
-- T3 + T1 = T3.T1
-- T3 + T3 = T3.T3
-- T4 + T1 = T4.T1
-- T4 + T3 = T4.T3
-- T4 + T4 = T4.T4
+ZVS/ZCLS sources describe a more detailed 14-toneme system combining pitch and length/contour. Use the canonical reference for the full map and status notes.
 
-### Changed Combinations (Section 2 - Tone Sandhi)
-- T1 + T3 → T2 + T3 (Rule 01)
-- T1 + T4 → T1 + T2 (Rule 03)
-- T3 + T1 → T2 + T1 (Rule 05)
-- T3 + T3 → T2 + T3 (Rule 06)
-- T3 + T4 → T3 + T2 (Rule 07)
-- T4 + T1 → T4 + T1 (Rule 09, unchanged)
-- T4 + T3 → T4 + T3 (Rule 10, unchanged)
-- T4 + T4 → T4 + T4 (Rule 11, unchanged)
+## Minimal Pair Example
 
-## Tone-Dependent Word Meanings
+- `van` (Mid-Low/short) = thin
+- `ván` (High/long, analysis) = sky
 
-| Word | T1 (High) | T3 (Low) | T4 (Creaky) |
-|------|-----------|----------|-------------|
-| khem | lie/deceive | thin/weak (after illness) | — |
-| nam | smell | odoriferous | — |
-| zu | alcohol/distillate | — | rain (with guah-) |
-| ta | completive aspect | beginning | — |
-| ci | say/speak | — | — |
-| ne | eat/drink | — | — |
-| pai | go/move | — | — |
-| om | exist/stay | — | — |
+## Implementation Notes
 
-## Written Zolai
+- Do not guess tone from plain text alone unless a labeled model/data source exists.
+- Store tone as explicit metadata (`T1..T4`, `P1S..`, or Chao) when available.
+- For TTS/ASR, keep segmental IPA and tone labels separate fields.
 
-Written Zolai **does NOT mark tones**. Same spelling = different meanings.
-Context determines meaning. Tone marks used in academic notation:
-- Acute accent (´) = T1 (high)
-- Grave accent (`) = T3 (low)
-- Creaky marker (ː) = T4 (creaky)
+## Sources
 
-## Implications for NLP
-
-1. Morphology analyzer must list ALL possible meanings
-2. Context is required to disambiguate tone
-3. Tone sandhi affects compound pronunciation
-4. Dictionary entries may need tone labels
-
-## Source Document
-`data/reference/grammar/lesson_02_Tone_Sandhi_Tedim_Zomi_Toponyms.md` - 58 pages by Taang Zomi
+- `zolai-wiki/linguistics/phonetics_ipa.md`
+- `zolai-wiki/grammar/phonology_complete.md`
+- `data/reference/grammar/lesson_02_Tone_Sandhi_Tedim_Zomi_Toponyms.md`

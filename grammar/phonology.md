@@ -153,12 +153,18 @@ The presence or absence of final `h` changes meaning entirely:
 
 ## 6. Tone System (Basic Overview)
 
-*Zolai Gelhmaan Bu* identifies a complex tonal system. While not always marked in standard orthography:
-- **Tone I (Flat/Level):** `Phei2pai`
-- **Tone II (Falling):** `Nuaikiat`
-- Double vowels can indicate long tones: `vaan` (sky) vs `van` (goods)
+Zolai is tonal. Ordinary orthography usually does not mark tone; analysis uses explicit tone labels.
 
-*For detailed tone rules, see [tones.md](tones.md).*
+| Practical tone | IPA (approx.) | Chao | Description |
+|---|---|---|---|
+| T1 High | ˥ | 55 | High level |
+| T2 Mid | ˧ | 33 | Mid level |
+| T3 Low | ˩ | 11 | Low level |
+| T4 Falling | ˥˩ | 51 | Falling contour |
+
+ZVS/ZCLS sources also describe a 14-toneme analysis combining pitch and length/contour. Double vowels can indicate length and may correlate with tone/meaning (e.g. `vaan` vs `van`), but confirm with dictionary/tone-labeled data.
+
+*For detailed tone rules, see [tones.md](tones.md). Canonical IPA/tone map: [../linguistics/phonetics_ipa.md](../linguistics/phonetics_ipa.md).*
 
 ---
 *Reference: Zolai Sinna Bu (Lessons 1–6), Zolai Gelhmaan Bu (Vol I), Zolai Khanggui (AD 1899–2013, pp. 12–17), ZVS Standard Format.*

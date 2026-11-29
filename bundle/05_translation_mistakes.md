@@ -42,12 +42,12 @@ To maintain pure Zolai Tedim literacy, the system MUST filter out the following 
 
 | Avoid (Non-Tedim) | Prefer (Pure Tedim) | Grammatical Category |
 | :--- | :--- | :--- |
-| **tua / tua** | **tua** | That / Then (Demonstrative) |
-| **pasian** | **pasian** | God (Proper Noun) |
-| **topa** | **topa** | Lord / Master |
-| **tapa** | **tapa** | Son |
-| **gam** | **gam** | Country / Land |
-| **kumpipa** | **kumpipa** | King / Ruler |
+| **cu / cun** | **tua** | That / Then (Demonstrative) |
+| **pathian** | **Pasian** | God (Proper Noun) |
+| **bawipa** | **Topa** | Lord / Master |
+| **fapa** | **tapa** | Son |
+| **ram** | **gam** | Country / Land |
+| **siangpahrang** | **kumpipa** | King / Ruler |
 | **bia** | **thu** | Word / Message |
 | **ka hmu** | **ka mu** | See (Verb) |
 
@@ -1013,9 +1013,9 @@ In Zolai, the "Heart" (`Lung`) is the seat of intellect and emotion, similar to 
 Avoid these common mistakes when generating Zolai Tedim.
 
 ## 1. Mixing Dialects
-- **Mistake:** Using "pasian" (Hakha) for God.
+- **Mistake:** Using "pathian" (Hakha/Falam) for God.
 - **Correct:** Always use "Pasian".
-- **Also avoid:** `gam` (use `gam`), `tapa` (use `tapa`), `topa` (use `topa`), `???` (use `kumpipa`), `tua`/`tuan` (use `tua`), `nunnak` (use `nuntakna`), `zalenna` (use `suahtakna`)
+- **Also avoid:** `ram` (use `gam`), `fapa` (use `tapa`), `bawipa` (use `Topa`), `siangpahrang` (use `kumpipa`), `cu`/`cun` (use `tua`), `nunnak` (use `nuntakna`), `suah` (use `suahtakna`)
 
 ## 2. Incorrect Greeting Responses
 - **Mistake:** Replying "Man ei" when asked "Na dam na?" (How are you?).

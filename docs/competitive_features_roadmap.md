@@ -3,6 +3,7 @@
 > Based on competitive audit of zomi.me and zomidictionary.app (2026-04-14)
 > Reference: `artifacts/competitive_audit_report.md`
 
+**Last reviewed:** 2026-11-25 (workspace plan refresh; verify statuses against current repo evidence before execution)
 ## Current State Summary
 
 | Asset | Status |

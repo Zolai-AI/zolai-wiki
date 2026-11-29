@@ -1,7 +1,8 @@
 # Tones and Phonology (Awsaang)
-> Last updated: 2026-09-10
+> Last updated: 2026-05-14
+> **Canonical reference**: [../linguistics/phonetics_ipa.md](../linguistics/phonetics_ipa.md) for IPA grapheme/tone mapping, Chao numbers, and implementation rules.
 
-Tedim Zolai is a **tonal language**. The ZVS (Zokam Standard Version) and ZCLS standards recognize a practical system of pitch and length.
+Tedim Zolai is a **tonal language**. The ZVS (Zokam Standard Version) and ZCLS standards describe both a practical 4-tone pedagogy and a more detailed 14-toneme analysis. Use the canonical reference for the full inventory.
 
 ---
 

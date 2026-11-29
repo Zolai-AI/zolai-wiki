@@ -2,6 +2,7 @@
 
 > Last updated: 2026-04-20
 
+**Last reviewed:** 2026-11-25 (workspace plan refresh; verify statuses against current repo evidence before execution)
 ## Active Models
 
 | Model | Adapter Repo | Method | LoRA | Hardware |
