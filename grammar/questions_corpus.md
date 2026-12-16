@@ -66,4 +66,4 @@
 
 - [questions_and_answers.md](questions_and_answers.md) — Everyday question patterns and answers
 - [rhetorical_questions.md](rhetorical_questions.md) — Rhetorical questions (`diam`)
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

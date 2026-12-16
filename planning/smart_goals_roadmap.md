@@ -1,4 +1,4 @@
-> **DEPRECATED (2026-11-24)** — canonical: [`docs/ROADMAP.md`](../../docs/ROADMAP.md). This file is retained for history only; do not use it as the current roadmap.
+> **DEPRECATED (2026-11-24)** — canonical: `docs/ROADMAP.md`. This file is retained for history only; do not use it as the current roadmap.
 
 # Zolai Project — SMART Goals & Roadmap
 > Last updated: 2026-04-20 | Status: Active

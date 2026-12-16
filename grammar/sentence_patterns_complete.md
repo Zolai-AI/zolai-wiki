@@ -189,4 +189,4 @@
 
 - [sentence_structures.md](sentence_structures.md) — Complete sentence structures with Bible examples
 - [bible_grammar_patterns.md](bible_grammar_patterns.md) — Grammar patterns from Bible corpus
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

@@ -391,4 +391,4 @@ Pattern: **[Emphatic pronoun] + [agreement marker] + hi hi**
 
 - [sentence_patterns_complete.md](sentence_patterns_complete.md) — Corpus pattern frequency analysis (Bible vs Zomidaily)
 - [bible_grammar_patterns.md](bible_grammar_patterns.md) — Grammar patterns from Bible corpus
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

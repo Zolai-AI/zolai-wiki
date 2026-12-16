@@ -229395,7 +229395,7 @@ keitektek
 > *Kerf pen bangmah a phialo thute ahi hi.*
 
 ### kerfuffle
-**[]** (n.): [sing ](Brit infml) ရုန်းရင်းဆန်ခတ်ဖြစ်ခြင်း။ ဝရုန်းသုန်းကားဖြစ်ခြင်း။
+**[]** (n.): sing ရုန်းရင်းဆန်ခတ်ဖြစ်ခြင်း။ ဝရုန်းသုန်းကားဖြစ်ခြင်း။
 **CEFR:** C2
 
 ### keriothhezron
