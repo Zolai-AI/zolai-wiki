@@ -121,4 +121,4 @@
 
 - [questions_corpus.md](questions_corpus.md) — Corpus-verified question word examples from Bible
 - [rhetorical_questions.md](rhetorical_questions.md) — Rhetorical vs genuine questions (`diam` vs `hiam`)
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

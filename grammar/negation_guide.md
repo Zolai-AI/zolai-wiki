@@ -76,4 +76,4 @@
 
 - [negation_corpus.md](negation_corpus.md) — Corpus-verified negation examples from Bible
 - [questions_and_answers.md](questions_and_answers.md) — Question patterns with negation
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

@@ -52,4 +52,4 @@
 
 - [tense_markers.md](tense_markers.md) — Complete tense, aspect & mood reference
 - [verbs_corpus.md](verbs_corpus.md) — Verb forms from Bible corpus
-- [MASTER_GRAMMAR_REFERENCE.md](../../context/MASTER_GRAMMAR_REFERENCE.md) — Full grammar reference
+- MASTER_GRAMMAR_REFERENCE.md — Full grammar reference

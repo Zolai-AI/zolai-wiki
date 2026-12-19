@@ -3952,7 +3952,7 @@ When the relative clause is more descriptive, the verb often stays in its primar
 The ZVS and TDB77 Bibles consistently follow this subject-dependent negation:
 - `Thupha nong piak kei leh...` (If you don't give me a blessing) — *Gen 32:26*
 - `Nong pia ding-te hi; tua hi kei leh...` (You shall give it; otherwise...) — *1 Sam 2:16*
-- *See [Biblical Sentence Patterns](grammar/biblical_sentence_patterns.md) for more.*
+- *See [Biblical Sentence Patterns](../grammar/biblical_sentence_patterns.md) for more.*
 
 ### The "Provided that / As long as" (Ciang)
 The temporal/conditional marker `ciang` can function as "when" or "provided that".
@@ -4185,7 +4185,7 @@ The presence or absence of final `h` changes meaning entirely:
 - **Tone II (Falling):** `Nuaikiat`
 - Double vowels can indicate long tones: `vaan` (sky) vs `van` (goods)
 
-*For detailed tone rules, see [tones.md](grammar/tones.md).*
+*For detailed tone rules, see [tones.md](../grammar/tones.md).*
 
 ---
 *Reference: Zolai Sinna Bu (Lessons 1–6), Zolai Gelhmaan Bu (Vol I), Zolai Khanggui (AD 1899–2013, pp. 12–17), ZVS Standard Format.*
