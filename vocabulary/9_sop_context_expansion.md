@@ -13,7 +13,7 @@ The 9 SOP is a standardized framework for enriching dictionary entries with cont
 **Categories:**
 - **Verb** — Action or state (ne = eat, ka = go)
 - **Noun** — Person, place, thing (khat = egg, pasian = God)
-- **Adjective** — Describes noun (thlak = good, thla = big)
+- **Adjective** — Describes noun (hoih = good, thla = big)
 - **Adverb** — Modifies verb/adjective (ciangin = then, ahih = because)
 - **Preposition** — Shows relationship (in = by, a = at)
 - **Pronoun** — Replaces noun (ka = I, nang = you)
@@ -65,9 +65,9 @@ The 9 SOP is a standardized framework for enriching dictionary entries with cont
 **Example:**
 ```json
 {
-  "zo": "thlak",
+  "zo": "hoih",
   "en": "good",
-  "antonyms": ["thla", "thla-a"]
+  "antonyms": ["hoihlo"]
 }
 ```
 
